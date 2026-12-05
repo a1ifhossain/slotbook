@@ -1,0 +1,9 @@
+{% load static %}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Slotbook</title><link rel="stylesheet" href="{% static 'desk/style.css' %}"><script defer src="{% static 'desk/app.js' %}"></script></head><body>
+<header><b>Slotbook</b><span>Advising desk</span></header>
+<main><h1>Session planner</h1><p>Reserve 30-minute advising sessions and manage upcoming appointments.</p>
+<div id="metrics"></div><div class="layout"><section><h2>Upcoming sessions</h2><label>Find an advisor or guest<input id="search" type="search" placeholder="Name or specialty"></label><div id="rows"></div></section>
+<aside><h2>Manage session</h2><form><label>Session<select id="target" required></select></label>
+<label>Guest name<input id="guest" maxlength="100" required></label>
+<button id="submit">Reserve session</button></form><p id="notice" role="status"></p></aside></div>
+</main></body></html>
